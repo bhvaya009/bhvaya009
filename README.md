@@ -1,4 +1,4 @@
-# Hi there, I'm bhvaya009 👋
+# Hi there, I'm Shreya 👋
 
 Welcome to my GitHub profile! I'm passionate about creating impactful software solutions and contributing to the open-source community.
 
@@ -63,7 +63,7 @@ A project that demonstrates your versatility and problem-solving abilities.
 
 - **Portfolio:** [Your Portfolio](https://yourportfolio.com)
 - **LinkedIn:** [Your LinkedIn](https://linkedin.com/in/yourprofile)
-- **Twitter:** [@yourhandle](https://twitter.com/yourhandle)
+- **Twitter:** [Your Twitter](https://twitter.com/yourhandle)
 - **Email:** [your.email@example.com](mailto:your.email@example.com)
 
 ## 📊 Recent Activity
